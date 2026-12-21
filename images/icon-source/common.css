@@ -1,0 +1,8 @@
+html,body{margin:0;width:512px;height:512px;background:transparent;overflow:hidden}
+.tile{position:absolute;inset:0;border-radius:104px;overflow:hidden}
+.win{position:absolute;border-radius:28px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.06)}
+.bar{height:44px;display:flex;align-items:center;gap:12px;padding-left:22px}
+.bar i{width:16px;height:16px;border-radius:50%;display:block}
+.code{font:600 30px/46px "JetBrains Mono",Menlo,monospace;padding:18px 26px;white-space:pre}
+.k{color:#CF8E6D}.f{color:#56A8F5}.p{color:#C77DBB}.s{color:#6AAB73}.a{color:#B3AE60}.t{color:#BCBEC4}.n{color:#2AACB8}
+.K{color:#569CD6}.F{color:#DCDCAA}.P{color:#9CDCFE}.S{color:#CE9178}.A{color:#DCDCAA}.T{color:#4EC9B0}.C{color:#CCCCCC}

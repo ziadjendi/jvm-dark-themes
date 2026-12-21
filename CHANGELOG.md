@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- New icon: a Dark Kotlin editor with Spring code inside an orange-to-blue frame.
+
 ## 0.1.0
 
 - First public release, as **JVM Dark Themes** by `ziadjendi`.

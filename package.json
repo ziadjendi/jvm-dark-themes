@@ -2,7 +2,7 @@
   "name": "jvm-dark-themes",
   "displayName": "JVM Dark Themes: Dark Kotlin + Dark TS",
   "description": "Two dark themes for Kotlin, Java, Spring Boot and TypeScript: Dark Kotlin, with an IntelliJ-style palette, and Dark TS, with the TypeScript colours of VS Code's Dark Modern, so Kotlin and TypeScript look alike. Extra highlighting for Kotlin keywords, string templates, KDoc and Spring ${} placeholders.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "ziadjendi",
   "author": {
     "name": "Ziad Jendi",
