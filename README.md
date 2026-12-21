@@ -1,12 +1,13 @@
 # JVM Dark Themes: Dark Kotlin + Dark TS
 
-Two dark themes for Kotlin, Java and Spring Boot in VS Code and Cursor, plus extra highlighting that
-the standard grammars leave out.
+Two dark themes for Kotlin, Java, Spring Boot and TypeScript in VS Code and Cursor, plus extra
+highlighting for Kotlin and Spring that the standard grammars leave out. Both themes colour Kotlin and
+TypeScript, so you can keep one theme across a backend and a frontend.
 
 | Theme | Idea |
 | --- | --- |
-| **Dark Kotlin** | A calm IntelliJ-style palette: orange keywords, blue function declarations, purple properties, green strings. |
-| **Dark TS** | The TypeScript colours of VS Code's Dark Modern, mapped onto Kotlin, Java and Spring, so JVM code looks like your TypeScript. |
+| **Dark Kotlin** | A calm IntelliJ-style palette: orange keywords, blue function declarations, purple properties, green strings, used for Kotlin and TypeScript alike. |
+| **Dark TS** | The TypeScript colours of VS Code's Dark Modern, for TypeScript and mapped onto Kotlin, Java and Spring, so both look the same. |
 
 ### Dark Kotlin
 
