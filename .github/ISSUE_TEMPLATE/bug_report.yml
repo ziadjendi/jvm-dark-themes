@@ -1,0 +1,35 @@
+name: Colour problem or bug
+description: Something is coloured wrongly or does not work.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What looks wrong?
+      description: Paste a screenshot and say which code it is.
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options: [Dark Kotlin, Dark TS]
+    validations:
+      required: true
+  - type: input
+    id: filetype
+    attributes:
+      label: File type
+      placeholder: ".kt, .java, application.yml, .ts"
+    validations:
+      required: true
+  - type: input
+    id: editor
+    attributes:
+      label: Editor and language extension
+      placeholder: "Cursor 2.3 with Kotlin by JetBrains 0.0.245"
+  - type: input
+    id: version
+    attributes:
+      label: Theme version
+      placeholder: "0.1.0"

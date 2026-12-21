@@ -1,0 +1,21 @@
+{
+  "scopeName": "kotlin.jvm-themes.strings.injection",
+  "injectionSelector": "L:string.quoted.double.kotlin, L:string.quoted.triple.kotlin",
+  "patterns": [
+    {
+      "begin": "\\$\\{",
+      "beginCaptures": { "0": { "name": "punctuation.definition.template-expression.begin.kotlin" } },
+      "end": "\\}",
+      "endCaptures": { "0": { "name": "punctuation.definition.template-expression.end.kotlin" } },
+      "contentName": "meta.template.expression.kotlin",
+      "patterns": [ { "include": "source.kotlin" } ]
+    },
+    {
+      "match": "(\\$)([A-Za-z_][A-Za-z0-9_]*)",
+      "captures": {
+        "1": { "name": "punctuation.definition.template-expression.begin.kotlin" },
+        "2": { "name": "variable.other.readwrite.kotlin" }
+      }
+    }
+  ]
+}

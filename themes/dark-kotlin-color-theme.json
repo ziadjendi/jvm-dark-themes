@@ -1,0 +1,251 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Dark Kotlin",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "colors": {
+    "editor.background": "#191A1C",
+    "editor.foreground": "#BCBEC4",
+    "editorCursor.foreground": "#CED0D6",
+    "editor.lineHighlightBackground": "#1F2024",
+    "editor.lineHighlightBorder": "#00000000",
+    "editor.selectionBackground": "#214283",
+    "editor.inactiveSelectionBackground": "#21428380",
+    "editor.selectionHighlightBackground": "#373B39",
+    "editor.wordHighlightBackground": "#373B39",
+    "editor.wordHighlightStrongBackground": "#402F33",
+    "editor.findMatchBackground": "#2D543F",
+    "editor.findMatchHighlightBackground": "#2D543F99",
+    "editor.findMatchBorder": "#42BD77",
+    "editorLineNumber.foreground": "#4B5059",
+    "editorLineNumber.activeForeground": "#A1A3AB",
+    "editorGutter.background": "#191A1C",
+    "editorGutter.addedBackground": "#549159",
+    "editorGutter.modifiedBackground": "#375FAD",
+    "editorGutter.deletedBackground": "#868A91",
+    "editorIndentGuide.background1": "#323438",
+    "editorIndentGuide.activeBackground1": "#4E5157",
+    "editorWhitespace.foreground": "#6F737A",
+    "editorRuler.foreground": "#323438",
+    "editorBracketMatch.background": "#43454A",
+    "editorBracketMatch.border": "#00000000",
+    "editorBracketHighlight.foreground1": "#BCBEC4",
+    "editorBracketHighlight.foreground2": "#BCBEC4",
+    "editorBracketHighlight.foreground3": "#BCBEC4",
+    "editorBracketHighlight.foreground4": "#BCBEC4",
+    "editorBracketHighlight.foreground5": "#BCBEC4",
+    "editorBracketHighlight.foreground6": "#BCBEC4",
+    "editorBracketHighlight.unexpectedBracket.foreground": "#F75464",
+    "editorError.foreground": "#FA6675",
+    "editorWarning.foreground": "#F2C55C",
+    "editorOverviewRuler.errorForeground": "#D64D5B",
+    "editorOverviewRuler.warningForeground": "#C29E4A",
+    "editorOverviewRuler.findMatchForeground": "#42BD77",
+    "editorInlayHint.foreground": "#868A91",
+    "editorInlayHint.background": "#393B40",
+    "editorHoverWidget.background": "#27282B",
+    "editorSuggestWidget.background": "#27282B",
+    "editorWidget.background": "#27282B",
+    "editorCodeLens.foreground": "#8D9199",
+    "editorLink.activeForeground": "#3887A1",
+    "editorStickyScroll.background": "#191A1C",
+    "editorGroupHeader.tabsBackground": "#191A1C",
+    "tab.activeBackground": "#191A1C",
+    "terminal.background": "#191A1C"
+  },
+  "tokenColors": [
+    { "name": "Default text", "settings": { "foreground": "#BCBEC4" } },
+    {
+      "name": "Comment",
+      "scope": ["comment", "comment.line", "comment.block", "punctuation.definition.comment"],
+      "settings": { "foreground": "#7A7E85" }
+    },
+    {
+      "name": "Doc comment (KDoc / JavaDoc)",
+      "scope": ["comment.block.documentation", "comment.block.documentation punctuation.definition.comment"],
+      "settings": { "foreground": "#5F826B", "fontStyle": "italic" }
+    },
+    {
+      "name": "Doc comment tag",
+      "scope": ["storage.type.class.jsdoc", "keyword.other.documentation", "comment.block.documentation storage.type"],
+      "settings": { "foreground": "#67A37C", "fontStyle": "italic underline" }
+    },
+    {
+      "name": "Keyword",
+      "scope": [
+        "keyword", "keyword.control", "keyword.other",
+        "storage", "storage.type", "storage.modifier",
+        "constant.language", "variable.language",
+        "keyword.control.kotlin", "storage.type.kotlin", "storage.modifier.kotlin", "constant.language.kotlin"
+      ],
+      "settings": { "foreground": "#CF8E6D" }
+    },
+    {
+      "name": "Operator and punctuation",
+      "scope": ["keyword.operator", "keyword.operator.kotlin", "punctuation", "meta.brace"],
+      "settings": { "foreground": "#BCBEC4" }
+    },
+    {
+      "name": "Word operators (in / is / as / instanceof) are keywords in IntelliJ",
+      "scope": ["keyword.operator.expression", "keyword.operator.expression.kotlin", "keyword.operator.instanceof", "keyword.operator.new"],
+      "settings": { "foreground": "#CF8E6D" }
+    },
+    {
+      "name": "KDoc [Link]",
+      "scope": ["comment.block.documentation entity.name.type"],
+      "settings": { "foreground": "#ABADB3", "fontStyle": "italic" }
+    },
+    {
+      "name": "Spring placeholder body",
+      "scope": ["keyword.operator.spring", "meta.template.expression.spring", "meta.template.expression.kotlin"],
+      "settings": { "foreground": "#BCBEC4" }
+    },
+    {
+      "name": "String",
+      "scope": ["string", "string.quoted", "string.quoted.double.kotlin", "string.quoted.triple.kotlin", "punctuation.definition.string"],
+      "settings": { "foreground": "#6AAB73" }
+    },
+    {
+      "name": "String escape and template entry",
+      "scope": [
+        "constant.character.escape", "constant.character.escape.kotlin",
+        "variable.other.interpolated.kotlin", "variable.other.interpolated.expression.kotlin",
+        "punctuation.definition.template-expression", "punctuation.section.embedded"
+      ],
+      "settings": { "foreground": "#CF8E6D" }
+    },
+    {
+      "name": "Number",
+      "scope": ["constant.numeric", "constant.numeric.decimal.kotlin", "constant.numeric.hex.kotlin", "constant.numeric.binary.kotlin"],
+      "settings": { "foreground": "#2AACB8" }
+    },
+    {
+      "name": "Types and classes (plain in IntelliJ)",
+      "scope": ["entity.name.type", "entity.name.class", "support.type", "support.class", "support.type.kotlin", "entity.other.inherited-class"],
+      "settings": { "foreground": "#BCBEC4" }
+    },
+    {
+      "name": "Function declaration",
+      "scope": ["entity.name.function", "entity.name.function.kotlin"],
+      "settings": { "foreground": "#56A8F5" }
+    },
+    {
+      "name": "Function call (plain in IntelliJ)",
+      "scope": ["meta.function-call entity.name.function", "meta.method-call entity.name.function", "support.function"],
+      "settings": { "foreground": "#BCBEC4" }
+    },
+    {
+      "name": "Annotation",
+      "scope": [
+        "meta.annotation", "meta.annotation.kotlin", "entity.name.function.annotation.kotlin",
+        "punctuation.definition.annotation", "storage.type.annotation", "meta.decorator", "punctuation.decorator"
+      ],
+      "settings": { "foreground": "#B3AE60" }
+    },
+    {
+      "name": "Property / field",
+      "scope": ["variable.other.property", "variable.other.object.property", "variable.other.member", "support.variable.property"],
+      "settings": { "foreground": "#C77DBB" }
+    },
+    {
+      "name": "Constant / enum member",
+      "scope": ["variable.other.constant", "variable.other.enummember", "constant.other"],
+      "settings": { "foreground": "#C77DBB", "fontStyle": "italic" }
+    },
+    {
+      "name": "Local variable / parameter",
+      "scope": ["variable", "variable.parameter", "variable.other.readwrite", "variable.other.readwrite.kotlin"],
+      "settings": { "foreground": "#BCBEC4" }
+    },
+    {
+      "name": "Label",
+      "scope": ["entity.name.label", "punctuation.definition.label"],
+      "settings": { "foreground": "#32B8AF" }
+    },
+    {
+      "name": "XML / Android layout tag",
+      "scope": ["entity.name.tag", "meta.tag.preprocessor.xml", "punctuation.definition.tag"],
+      "settings": { "foreground": "#D5B778" }
+    },
+    {
+      "name": "XML attribute name",
+      "scope": ["entity.other.attribute-name"],
+      "settings": { "foreground": "#BCBEC4" }
+    },
+    {
+      "name": "XML entity reference",
+      "scope": ["constant.character.entity"],
+      "settings": { "foreground": "#56A8F5" }
+    },
+    {
+      "name": "JSON / YAML key",
+      "scope": ["support.type.property-name", "entity.name.tag.yaml"],
+      "settings": { "foreground": "#C77DBB" }
+    },
+    {
+      "name": "TODO",
+      "scope": ["comment keyword.codetag", "keyword.codetag.notation"],
+      "settings": { "foreground": "#8BB33D", "fontStyle": "italic" }
+    },
+    {
+      "name": "Invalid",
+      "scope": ["invalid", "invalid.illegal"],
+      "settings": { "foreground": "#F75464" }
+    },
+    {
+      "name": "Deprecated",
+      "scope": ["invalid.deprecated"],
+      "settings": { "fontStyle": "strikethrough" }
+    },
+    {
+      "name": "Markup",
+      "scope": ["markup.heading", "entity.name.section"],
+      "settings": { "foreground": "#CF8E6D", "fontStyle": "bold" }
+    },
+    { "scope": "markup.bold", "settings": { "fontStyle": "bold" } },
+    { "scope": "markup.italic", "settings": { "fontStyle": "italic" } },
+    { "scope": ["markup.inline.raw", "markup.fenced_code"], "settings": { "foreground": "#6AAB73" } },
+    { "scope": "markup.underline.link", "settings": { "foreground": "#3887A1" } }
+  ],
+  "semanticTokenColors": {
+    "namespace": "#BCBEC4",
+    "class": "#BCBEC4",
+    "struct": "#BCBEC4",
+    "interface": "#BCBEC4",
+    "enum": "#BCBEC4",
+    "type": "#BCBEC4",
+    "typeParameter": "#16BAAC",
+    "decorator": "#B3AE60",
+    "enumMember": { "foreground": "#C77DBB", "italic": true },
+
+    "property": "#C77DBB",
+    "property.static": { "foreground": "#C77DBB", "italic": true },
+    "property.modification": { "foreground": "#C77DBB", "underline": true },
+    "property.static.modification": { "foreground": "#C77DBB", "italic": true, "underline": true },
+
+    "variable": "#BCBEC4",
+    "variable.modification": { "foreground": "#BCBEC4", "underline": true },
+    "parameter": "#BCBEC4",
+
+    "function": "#BCBEC4",
+    "method": "#BCBEC4",
+    "operator": "#BCBEC4",
+    "function.static": { "foreground": "#BCBEC4", "italic": true },
+    "method.static": { "foreground": "#57AAF7", "italic": true },
+    "function.declaration": { "foreground": "#56A8F5", "italic": false },
+    "method.declaration": { "foreground": "#56A8F5", "italic": false },
+    "function.declaration.static": { "foreground": "#56A8F5", "italic": false },
+    "method.declaration.static": { "foreground": "#56A8F5", "italic": false },
+
+    "*.deprecated": { "strikethrough": true },
+
+    "keyword": "#CF8E6D",
+    "modifier": "#CF8E6D",
+    "comment": "#7A7E85",
+    "string": "#6AAB73",
+    "number": "#2AACB8",
+    "regexp": "#6AAB73",
+    "macro": "#B3AE60",
+    "label": "#32B8AF"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "scopeName": "kotlin.jvm-themes.kdoc.injection",
+  "injectionSelector": "L:comment.block.documentation.kotlin",
+  "patterns": [
+    { "match": "@(param|return|throws|exception|see|sample|property|constructor|receiver|suppress|since|author)\\b", "name": "storage.type.class.kdoc.kotlin" },
+    {
+      "match": "(\\[)([^\\]\\s]+)(\\])",
+      "captures": { "2": { "name": "entity.name.type.instance.kdoc.kotlin" } }
+    }
+  ]
+}

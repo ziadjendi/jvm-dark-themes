@@ -1,0 +1,8 @@
+test/**
+samples/**
+images/icon.svg
+.github/**
+.gitignore
+**/*.vsix
+dist/**
+images/screenshot-*.png

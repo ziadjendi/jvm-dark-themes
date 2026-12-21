@@ -1,0 +1,112 @@
+{
+  "name": "jvm-dark-themes",
+  "displayName": "JVM Dark Themes: Dark Kotlin + Dark TS",
+  "description": "Two dark themes for Kotlin, Java and Spring Boot: Dark Kotlin, with an IntelliJ-style palette, and Dark TS, which brings the TypeScript colours of VS Code's Dark Modern to JVM code. Extra highlighting for Kotlin keywords, string templates, KDoc and Spring ${} placeholders.",
+  "version": "0.1.0",
+  "publisher": "ziadjendi",
+  "author": {
+    "name": "Ziad Jendi",
+    "email": "ziadjendi@gmail.com"
+  },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#191A1C",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ziadjendi/jvm-dark-themes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ziadjendi/jvm-dark-themes/issues"
+  },
+  "homepage": "https://github.com/ziadjendi/jvm-dark-themes#readme",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "kotlin",
+    "java",
+    "spring boot",
+    "typescript",
+    "intellij",
+    "dark modern",
+    "color theme",
+    "jvm"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "workspaceContains:**/*.kt",
+    "workspaceContains:**/*.kts"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dark Kotlin",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-kotlin-color-theme.json"
+      },
+      {
+        "label": "Dark TS",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-ts-color-theme.json"
+      }
+    ],
+    "grammars": [
+      {
+        "scopeName": "kotlin.jvm-themes.keywords.injection",
+        "path": "./syntaxes/kotlin-keywords.injection.json",
+        "injectTo": [
+          "source.kotlin"
+        ]
+      },
+      {
+        "scopeName": "kotlin.jvm-themes.strings.injection",
+        "path": "./syntaxes/kotlin-strings.injection.json",
+        "injectTo": [
+          "source.kotlin"
+        ]
+      },
+      {
+        "scopeName": "kotlin.jvm-themes.kdoc.injection",
+        "path": "./syntaxes/kotlin-kdoc.injection.json",
+        "injectTo": [
+          "source.kotlin"
+        ]
+      },
+      {
+        "scopeName": "spring.jvm-themes.placeholders.injection",
+        "path": "./syntaxes/spring-placeholders.injection.json",
+        "injectTo": [
+          "source.spring-boot-properties",
+          "source.spring-boot-properties-yaml",
+          "source.java-properties"
+        ]
+      },
+      {
+        "scopeName": "spring.jvm-themes.properties-values.injection",
+        "path": "./syntaxes/spring-properties-values.injection.json",
+        "injectTo": [
+          "source.spring-boot-properties",
+          "source.java-properties"
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "jvmDarkThemes.installKotlin",
+        "title": "Install Kotlin Support for Syntax Colours",
+        "category": "JVM Dark Themes"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/themes.test.js"
+  }
+}

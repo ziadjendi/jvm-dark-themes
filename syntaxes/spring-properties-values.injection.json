@@ -1,0 +1,8 @@
+{
+  "scopeName": "spring.jvm-themes.properties-values.injection",
+  "injectionSelector": "L:string.unquoted.java-properties",
+  "patterns": [
+    { "match": "(?<![\\w.:/${-])(\\d+(?:\\.\\d+)?)(?![\\w.:/}-])", "name": "constant.numeric.spring" },
+    { "match": "(?<![\\w.:/${-])(true|false)(?![\\w.:/}-])", "name": "constant.language.spring" }
+  ]
+}

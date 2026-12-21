@@ -1,0 +1,10 @@
+name: Idea
+description: A colour change or a language to support.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true

@@ -1,0 +1,18 @@
+{
+  "scopeName": "kotlin.jvm-themes.keywords.injection",
+  "injectionSelector": "L:source.kotlin -comment -string",
+  "patterns": [
+    { "match": "(?<![\\w.$])(import|package)(?![\\w$])", "name": "keyword.control.import.kotlin" },
+    { "match": "(?<![\\w.$])(as\\??)(?![\\w$?])", "name": "keyword.control.as.kotlin" },
+    { "match": "(?<![\\w.$])(!in|!is|in|is)(?![\\w$])", "name": "keyword.operator.expression.kotlin" },
+    { "match": "(?<![\\w.$])(by|where|get|set)(?![\\w$])", "name": "keyword.other.kotlin" },
+    {
+      "match": "(?<![\\w$])(@)((?:file|field|get|set|param|property|receiver|delegate|setparam)\\s*:\\s*)?([A-Za-z_][\\w.]*)",
+      "captures": {
+        "1": { "name": "punctuation.decorator.kotlin" },
+        "2": { "name": "keyword.other.annotation-site.kotlin" },
+        "3": { "name": "entity.name.function.annotation.kotlin" }
+      }
+    }
+  ]
+}
